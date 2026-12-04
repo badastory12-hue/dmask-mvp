@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="ko">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>D마스크 · 위험 로트 대응</title><link rel="preconnect" href="https://cdn.jsdelivr.net"><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-jp-dynamic-subset.min.css"><link rel="stylesheet" href="style.css"><script defer src="workflow.js"></script><script defer src="app.js"></script></head>
+<body>
+<header><div class="header-inner"><div class="brand"><span class="logo" aria-hidden="true">D</span><span>D마스크 <small>생산 품질</small></span></div><div class="toolbar"><span class="badge">교육용 모의 데이터</span><label>시연할 담당자 <select id="role"><option value="production">생산 담당자</option><option value="quality">품질 담당자</option></select></label></div></div></header>
+<main>
+<div class="intro"><div><div class="eyebrow">성형 공정 품질 관리</div><h1>어느 로트부터 확인할까요?</h1><p>로트는 한 묶음으로 관리하는 생산 단위예요. 경보가 뜬 로트부터 살펴보고, 점검 결과를 남겨 주세요.</p></div><button class="secondary" id="availability"></button></div>
+<div id="notice" class="notice" role="status"></div>
+<div class="summary" id="summary"></div>
+<div class="grid"><section class="panel"><div class="panel-head"><h2>경보 목록</h2><span id="alert-count"></span></div><div id="list"></div><div class="panel-foot"><button class="secondary" id="receive">같은 경보 다시 보내기</button></div></section>
+<section class="panel" aria-label="로트 상세와 품질 판정"><div id="detail"></div></section></div>
+</main>
+</body></html>
